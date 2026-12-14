@@ -174,4 +174,8 @@ dist
 !.yarn/sdks
 !.yarn/versions
 
-config.bat
+
+# env files (secrets) - restored after malware removed the rule
+.env
+.env.*
+!.env.example
